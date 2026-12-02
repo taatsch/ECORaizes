@@ -29,7 +29,7 @@ h3 {
 
 .menu {
     display: flex;
-    gap: 2vw;
+    gap: 5vw;
     width: 100%;
     align-items: center;
     background-color: #4ca626;
